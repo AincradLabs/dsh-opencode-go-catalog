@@ -1,3 +1,14 @@
+<div align="center">
+  <img src="docs/assets/banner.webp" alt="OpenCode Go Catalog — Live-maintained model catalog for DeepSeek Harness" width="100%" />
+
+  <p>
+    <img src="https://img.shields.io/badge/Version-0.2.0-38BDF8?style=for-the-badge" alt="Version 0.2.0" />
+    <img src="https://img.shields.io/badge/DeepSeek_Harness-Plugin-1E293B?style=for-the-badge" alt="DeepSeek Harness Plugin" />
+    <img src="https://img.shields.io/badge/Models-33_Live-10B981?style=for-the-badge" alt="33 Models Live" />
+    <img src="https://img.shields.io/badge/License-MIT-CBD5E1?style=for-the-badge" alt="License" />
+  </p>
+</div>
+
 # dsh-opencode-go-catalog
 
 A live-maintained OpenCode Go model catalog for [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness)
